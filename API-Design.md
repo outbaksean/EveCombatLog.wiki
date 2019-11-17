@@ -1,4 +1,14 @@
-# Fitting
+# Methods
+- CreateFitting (fitting)
+- GetAllFittings ()
+- GetFitting (fittingName)
+- UpdateFitting (fittingName)
+- DeleteFitting (fittingName)
+- CreateCombatLogEntry (logEntry, fitting)
+- GetCombatLogEntries (fitting)
+- GetCombatLogEntry (combatLogEntryname)
+- UpdateCombatLogEntry (combatLogEntryName)
+- DeleteCombatLogEntry (combatLogEntryName)
 ## API/Fitting
 * Post - Create new fitting
 * Get - Get all fittings
