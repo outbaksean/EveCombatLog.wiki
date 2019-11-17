@@ -3,6 +3,8 @@
 ## Mock Lambda Test Tool 
 * C:\Users\%USERNAME%\.dotnet\tools\dotnet-lambda-test-tool-2.1.exe 
 * --port 5050
+## DynamoDB Local
+* AWS Explorer
 ## References
 * Amazon.Lambda.Core (1.1.0)
 * Amazon.Lambda.Serialization.Json (1.6.0)
