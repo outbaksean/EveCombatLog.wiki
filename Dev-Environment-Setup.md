@@ -1,0 +1,6 @@
+Visual Studio 2019
+C# Class Library targeting .NET Core 2.1
+Mock Lambda Test Tool - C:\Users\%USERNAME%\.dotnet\tools\dotnet-lambda-test-tool-2.1.exe
+--port 5050
+
+
