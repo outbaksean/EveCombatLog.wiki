@@ -4,7 +4,7 @@
 - GetFitting (fittingName)
 - UpdateFitting (fittingName)
 - DeleteFitting (fittingName)
-- CreateCombatLogEntry (logEntry, fitting)
+- CreateCombatLogEntry (combatLogEntry, fitting)
 - GetCombatLogEntries (fitting)
 - GetCombatLogEntry (combatLogEntryname)
 - UpdateCombatLogEntry (combatLogEntryName)
