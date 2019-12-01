@@ -10,5 +10,5 @@ AWS Lambda Project (.NET Core - C#)
 * Amazon.Lambda.Core (1.1.0)
 * Amazon.Lambda.Serialization.Json (1.6.0)
 * AWSSDK.DynamoDBv2 (3.3.101.71)
-
-
+## PostMan
+This tool helps with testing api calls
